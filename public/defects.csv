@@ -1,0 +1,6 @@
+InspectionID,Type,Description,Latitude,Longitude,VoiceNote
+1,Crack,Small hairline crack on bridge surface,34.0522,-118.2437,Spotted by drone operator
+2,Rust,Rusting on steel support beam,34.0525,-118.2440,Audible alert triggered
+3,Spall,Concrete spalling on edge,34.0530,-118.2435,Noted during inspection walk
+4,Delamination,Lifting concrete layer,34.0528,-118.2439,Spotted near beam joint
+5,Loose Bolt,Missing or loose bolt on railing,34.0532,-118.2442,Operator flagged via voice
